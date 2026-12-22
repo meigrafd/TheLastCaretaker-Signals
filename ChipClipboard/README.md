@@ -2,7 +2,7 @@
 
 Ein eigener kleiner UE4SS-Mod für The Last Caretaker (Update 8): Programme von Signalchips in die Windows-Zwischenablage kopieren oder als Datei speichern und wieder in einen Chip einsetzen. Er arbeitet mit dem [Sandkasten der Signal-Anleitung](https://meigrafd.github.io/TheLastCaretaker-Signals/#box) zusammen und braucht den Multiplayer-Mod nicht.
 
-**Stand:** außerhalb des Spiels getestet, im Spiel noch nicht.
+**Stand:** Ein Programm aus dem Sandkasten in einen Chip einsetzen (`Umschalt+F9`) ist im Spiel erprobt. Das Kopieren aus dem Spiel und die Dateien sind bisher nur außerhalb des Spiels getestet.
 
 ## Einbauen
 
@@ -28,7 +28,7 @@ Benötigt UE4SS v4.0.0. Spiel beenden und diesen Ordner `ChipClipboard` nach `�
 
 ## English
 
-A small stand-alone UE4SS mod: copies a signal chip's program to the clipboard as text (`F9`) and puts one from the clipboard into a chip (`Shift+F9`), or saves it as a file (`Ctrl+F9`) and loads one (`Ctrl+Shift+F9`). Needs UE4SS v4.0.0; copy this folder `ChipClipboard` into `ue4ss\Mods`, so that `enabled.txt`, `dlls` and `Scripts` lie directly in it. Tested outside the game only so far.
+A small stand-alone UE4SS mod: copies a signal chip's program to the clipboard as text (`F9`) and puts one from the clipboard into a chip (`Shift+F9`), or saves it as a file (`Ctrl+F9`) and loads one (`Ctrl+Shift+F9`). Needs UE4SS v4.0.0; copy this folder `ChipClipboard` into `ue4ss\Mods`, so that `enabled.txt`, `dlls` and `Scripts` lie directly in it. Putting a program from the sandbox into a chip (`Shift+F9`) has been tried in the game; copying from the game and the files have been tested outside the game only.
 
 ## Building
 
