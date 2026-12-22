@@ -505,7 +505,7 @@ extern "C" __declspec(dllexport) int run_host(const wchar_t* dll, const char* sc
         lua.register_function("FakeWindow", &fake_window);
         mod->on_update();
         mod->on_unreal_init();
-        mod->on_lua_start(L"CoopSync", lua, lua, lua, &lua);
+        mod->on_lua_start(L"OtherMod", lua, lua, lua, &lua);
         if (lua_getglobal(lua.get_lua_state(), "ChipTextGet") != LUA_TNIL) throw std::runtime_error("registered for a foreign mod");
         lua_pop(lua.get_lua_state(), 1);
         mod->on_lua_start(L"ChipClipboard", lua, lua, lua, &lua);
