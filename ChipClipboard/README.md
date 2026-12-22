@@ -2,7 +2,7 @@
 
 Ein eigener kleiner UE4SS-Mod für The Last Caretaker (Update 8): Programme von Signalchips in die Windows-Zwischenablage kopieren oder als Datei speichern und wieder in einen Chip einsetzen. Er arbeitet mit dem [Sandkasten der Signal-Anleitung](https://meigrafd.github.io/TheLastCaretaker-Signals/#box) zusammen und braucht den Multiplayer-Mod nicht.
 
-**Stand:** Ein Programm aus dem Sandkasten in einen Chip einsetzen (`Umschalt+F9`) ist im Spiel erprobt. Das Kopieren aus dem Spiel und die Dateien sind bisher nur außerhalb des Spiels getestet.
+**Stand:** Kopieren (`F9`) und Einsetzen (`Umschalt+F9`) sind im Spiel erprobt. Die Dateien sind bisher nur außerhalb des Spiels getestet.
 
 ## Einbauen
 
@@ -18,7 +18,7 @@ Benötigt UE4SS v4.0.0. Spiel beenden und diesen Ordner `ChipClipboard` nach `�
 | `Strg+Umschalt+F9` | Programm aus einer Datei in den angeschauten Chip laden |
 
 - Name und Ordner wählst du im normalen Windows-Fenster. Beim ersten Mal öffnet es „Dokumente“, danach den zuletzt benutzten Ordner. Das Spiel läuft währenddessen weiter.
-- Die Datei ist eine Textdatei. Ihr Inhalt lässt sich kopieren und im Sandkasten mit `Strg+V` einsetzen.
+- Die Datei ist eine Textdatei. Ihr Inhalt lässt sich kopieren und im Chip-Editor des Sandkastens mit `Strg+V` einsetzen.
 - Ist ein Chip-Editor offen, gilt dessen Chip.
 - Das Programm beginnt nach dem Einsetzen von vorn.
 - Module, die bei einem Ein- oder Ausgang fest ausgewählt waren, sind nicht dabei. Das Spiel lässt sie beim eigenen „Programm kopieren“ ebenfalls weg. Im Editor neu auswählen.
@@ -28,7 +28,7 @@ Benötigt UE4SS v4.0.0. Spiel beenden und diesen Ordner `ChipClipboard` nach `�
 
 ## English
 
-A small stand-alone UE4SS mod: copies a signal chip's program to the clipboard as text (`F9`) and puts one from the clipboard into a chip (`Shift+F9`), or saves it as a file (`Ctrl+F9`) and loads one (`Ctrl+Shift+F9`). Needs UE4SS v4.0.0; copy this folder `ChipClipboard` into `ue4ss\Mods`, so that `enabled.txt`, `dlls` and `Scripts` lie directly in it. Putting a program from the sandbox into a chip (`Shift+F9`) has been tried in the game; copying from the game and the files have been tested outside the game only.
+A small stand-alone UE4SS mod: copies a signal chip's program to the clipboard as text (`F9`) and puts one from the clipboard into a chip (`Shift+F9`), or saves it as a file (`Ctrl+F9`) and loads one (`Ctrl+Shift+F9`). Needs UE4SS v4.0.0; copy this folder `ChipClipboard` into `ue4ss\Mods`, so that `enabled.txt`, `dlls` and `Scripts` lie directly in it. Copying and putting in have been tried in the game; the files have been tested outside the game only.
 
 ## Building
 
