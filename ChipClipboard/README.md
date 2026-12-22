@@ -6,7 +6,7 @@ Ein eigener kleiner UE4SS-Mod für The Last Caretaker (Update 8): Programme von 
 
 ## Einbauen
 
-Benötigt UE4SS v4.0.0. Spiel beenden und den Ordner `mod\ChipClipboard` nach `…\Voyage\Binaries\Win64\ue4ss\Mods\` kopieren. Zum Entfernen den Ordner dort löschen.
+Benötigt UE4SS v4.0.0. Spiel beenden und diesen Ordner `ChipClipboard` nach `…\Voyage\Binaries\Win64\ue4ss\Mods\` kopieren. Direkt darin müssen `enabled.txt`, `dlls` und `Scripts` liegen; `enabled.txt` ist leer und schaltet den Mod ein. Zum Entfernen den Ordner dort löschen.
 
 ## Benutzen
 
@@ -28,11 +28,13 @@ Benötigt UE4SS v4.0.0. Spiel beenden und den Ordner `mod\ChipClipboard` nach `�
 
 ## English
 
-A small stand-alone UE4SS mod: copies a signal chip's program to the clipboard as text (`F9`) and puts one from the clipboard into a chip (`Shift+F9`), or saves it as a file (`Ctrl+F9`) and loads one (`Ctrl+Shift+F9`). Needs UE4SS v4.0.0; copy `mod\ChipClipboard` into `ue4ss\Mods`. Tested outside the game only so far.
+A small stand-alone UE4SS mod: copies a signal chip's program to the clipboard as text (`F9`) and puts one from the clipboard into a chip (`Shift+F9`), or saves it as a file (`Ctrl+F9`) and loads one (`Ctrl+Shift+F9`). Needs UE4SS v4.0.0; copy this folder `ChipClipboard` into `ue4ss\Mods`, so that `enabled.txt`, `dlls` and `Scripts` lie directly in it. Tested outside the game only so far.
 
 ## Building
 
-    py -3 build.py <UE4SS.dll> mod/ChipClipboard/dlls
+The source is in `ChipClipboard-source`; run from there:
+
+    py -3 build.py <UE4SS.dll> ../ChipClipboard/dlls
     py -3 test/test.py <RE-UE4SS source at v4.0.0> <fmt 11.2.0 source> [<UE4SS.dll>] [--clipboard] [--windows]
 
 Needs the MSVC build tools.

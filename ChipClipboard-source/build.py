@@ -1,4 +1,4 @@
-"""Builds the mod's DLL (mod/ChipClipboard/dlls/main.dll) into out/main.dll.
+"""Builds the mod's DLL (../ChipClipboard/dlls/main.dll) into out/main.dll.
 
     py -3 build.py <path to UE4SS.dll> [<copy the DLL here>]
 

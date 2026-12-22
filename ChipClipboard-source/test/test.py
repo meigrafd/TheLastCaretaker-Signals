@@ -54,7 +54,7 @@ def main():
 
     scripts = OUT / "ChipClipboard/Scripts"
     shutil.rmtree(scripts, ignore_errors=True)
-    shutil.copytree(HERE.parent / "mod/ChipClipboard/Scripts", scripts)
+    shutil.copytree(HERE.parent.parent / "ChipClipboard/Scripts", scripts)
     env = dict(os.environ, CHIP_SCRIPTS=scripts.as_posix(), CHIP_SAMPLES=(HERE / "samples.txt").as_posix())
     if "--clipboard" in sys.argv:
         env["CHIP_CLIPBOARD"] = "1"
@@ -73,7 +73,7 @@ def main():
     if any(p.returncode for p in going):
         sys.exit(1)
     if len(args) > 2:
-        build.build(Path(args[2]).resolve(), HERE.parent / "mod/ChipClipboard/dlls")
+        build.build(Path(args[2]).resolve(), HERE.parent.parent / "ChipClipboard/dlls")
         print("ok  the real UE4SS.dll has every function the DLL needs")
 
 
