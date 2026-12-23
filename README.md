@@ -18,4 +18,6 @@ Die Anleitung ist eine einzelne Datei, [`docs/index.html`](docs/index.html), und
 
 ---
 
+Licensed under the GNU General Public License v3.0, see [LICENSE](LICENSE): you may use, change and share the code, but anything you distribute that is based on it must be released under the same license, with its source.
+
 Inoffizielles Projekt eines Spielers. Bilder und Namen stammen aus dem Spiel The Last Caretaker und gehören dessen Rechteinhabern. / Unofficial fan project. Pictures and names come from the game The Last Caretaker and belong to their owners.
